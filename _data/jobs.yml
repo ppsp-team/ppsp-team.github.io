@@ -6,7 +6,7 @@ jobs:
   # Internship 2027 - EEG Data Acquisition (mobile hyperscanning)
   # ============================================================================
   - id: eeg-acquisition-hyperscanning
-    active: true
+    active: false
     type: internship
     title:
       fr: "Stagiaire en acquisition EEG"
@@ -749,7 +749,7 @@ jobs:
   # Internship 2027 - Virtual and Augmented Reality (VR hyperscanning)
   # ============================================================================
   - id: hyperscanning-ar-vr
-    active: true
+    active: false
     type: internship
     title:
       fr: "Stagiaire en réalité virtuelle et augmentée"
@@ -1484,7 +1484,7 @@ jobs:
   # Internship 2027 - Dyadic Neurofeedback (EEG hyperscanning)
   # ============================================================================
   - id: dyadic-neurofeedback
-    active: true
+    active: false
     type: internship
     title:
       fr: "Stagiaire en neurofeedback"
